@@ -1,0 +1,38 @@
+[
+  {
+    "batchId": "PROD-20231105-B01",
+    "date": "2023-11-05T08:00:00Z",
+    "productSku": "PRD-4001A",
+    "shift": "Day Shift",
+    "lineName": "Line A",
+    "totalUnitsTarget": 10000,
+    "unitsProducedGood": 9850,
+    "unitsScrapped": 150,
+    "productionTimeHours": 8.0,
+    "notes": "Run completed successfully, scrap rate slightly elevated due to material feed issue."
+  },
+  {
+    "batchId": "PROD-20231105-B02",
+    "date": "2023-11-05T16:00:00Z",
+    "productSku": "PRD-5522B",
+    "shift": "Day Shift",
+    "lineName": "Line B",
+    "totalUnitsTarget": 5000,
+    "unitsProducedGood": 4995,
+    "unitsScrapped": 5,
+    "productionTimeHours": 7.5,
+    "notes": "Excellent performance. Minimal scrap."
+  },
+  {
+    "batchId": "PROD-20231105-B03",
+    "date": "2023-11-06T00:00:00Z",
+    "productSku": "PRD-4001A",
+    "shift": "Night Shift",
+    "lineName": "Line A",
+    "totalUnitsTarget": 10000,
+    "unitsProducedGood": 9500,
+    "unitsScrapped": 500,
+    "productionTimeHours": 8.0,
+    "notes": "Significant scrap spike. Investigation pending regarding machine calibration mid-shift."
+  }
+]

@@ -1,0 +1,35 @@
+[
+  {
+    "recordId": "WST-20231105-001",
+    "date": "2023-11-05T09:30:00Z",
+    "location": "Manufacturing Line A",
+    "wasteType": "Plastic Scrap (PET)",
+    "quantityKg": 150.5,
+    "unitOfMeasure": "kg",
+    "disposalMethod": "Recycled",
+    "costPerKg": 0.05,
+    "notes": "Standard daily trim waste from product 4001."
+  },
+  {
+    "recordId": "WST-20231105-002",
+    "date": "2023-11-05T11:45:00Z",
+    "location": "Warehouse B",
+    "wasteType": "Cardboard Packaging",
+    "quantityKg": 85.0,
+    "unitOfMeasure": "kg",
+    "disposalMethod": "Recycled",
+    "costPerKg": 0.02,
+    "notes": "Received bulk shipment of raw materials."
+  },
+  {
+    "recordId": "WST-20231105-003",
+    "date": "2023-11-05T14:00:00Z",
+    "location": "Maintenance Workshop",
+    "wasteType": "Hazardous Waste (Oils)",
+    "quantityLiters": 25.0,
+    "unitOfMeasure": "L",
+    "disposalMethod": "Specialized Incineration",
+    "costPerKg": 1.50,
+    "notes": "Routine oil change on press machine #3."
+  }
+]
